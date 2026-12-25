@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#09091b">
+<title>Kung Fu II — Shadow of the Tiger</title>
+<meta name="description" content="Fight through five gates and face Red Tiger in this 8-bit arcade game. Play free on your phone or keyboard.">
+<link rel="canonical" href="https://aahmed-se.github.io/kung-fu-ii/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://aahmed-se.github.io/kung-fu-ii/">
+<meta property="og:title" content="Kung Fu II — Shadow of the Tiger">
+<meta property="og:description" content="Fight through five gates and face Red Tiger in this 8-bit arcade game. Play free on your phone or keyboard.">
+<meta property="og:image" content="https://aahmed-se.github.io/kung-fu-ii/preview.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1152">
+<meta property="og:image:height" content="648">
+<meta property="og:image:alt" content="Two pixel-art fighters square off on a bridge at sunset under the Kung Fu II logo.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Kung Fu II — Shadow of the Tiger">
+<meta name="twitter:description" content="Five stages. Five bosses. Can you beat Red Tiger? Play free in your browser.">
+<meta name="twitter:image" content="https://aahmed-se.github.io/kung-fu-ii/preview.png">
+<meta name="twitter:image:alt" content="Two pixel-art fighters square off on a bridge at sunset under the Kung Fu II logo.">
+<style>
+*{box-sizing:border-box;touch-action:none;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}
+html,body{width:100%;height:100%;margin:0;overflow:hidden;background:#080817;color:#fff}
+body{display:flex;align-items:center;justify-content:center;flex-direction:column;font-family:monospace}
+#screen{width:min(100vw,177.777778vh);width:min(100vw,177.777778dvh);aspect-ratio:16/9;position:relative;isolation:isolate}
+canvas{display:block;width:100%;height:100%;image-rendering:pixelated;image-rendering:crisp-edges;image-rendering:pixelated;outline:0}
+#screen:after{content:'';position:absolute;inset:0;background:repeating-linear-gradient(transparent 0px,transparent 2px,rgba(12,2,24,.063) 2px,rgba(12,2,24,.063) 3px);pointer-events:none}
+#touch{display:none}
+.touch.play #touch{font:bold 15px monospace;display:flex;width:100%;height:min(38vw,210px,38dvh);position:absolute;bottom:max(2.5dvh,env(safe-area-inset-bottom));padding:0 max(3vw,env(safe-area-inset-left));align-items:end;justify-content:space-between;pointer-events:none}
+.keys{height:100%;aspect-ratio:1;display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(3,1fr);gap:2px;pointer-events:auto}
+#touch button{color:#fff4cd;font:bold clamp(12px,2vw,20px) monospace;box-shadow:0 3px #101229;border:2px solid #f4e6ce80;background:#0d112ed9;border-radius:14%;padding:0;cursor:pointer;pointer-events:auto}
+#touch button.down{background:#e6652a;border-color:#fce37e;transform:translateY(2px)}
+#touch .keys button{font-size:clamp(19px,4vw,32px)}
+.keys :nth-child(1){grid-area:1/2}.keys :nth-child(2){grid-area:2/1}.keys :nth-child(3){grid-area:2/3}.keys :nth-child(4){grid-area:3/2}
+.actions{display:flex;align-items:center;justify-content:end;gap:1.5vw;height:100%}
+#touch .actions button{height:44%;aspect-ratio:1;border-radius:50%;background:#bc2943e6}
+#touch .actions button:last-child{margin-top:-22%;background:#b64520ee}
+#touch .actions button.down{background:#ff9743}
+.touch.play #touch{opacity:.78}
+@media(orientation:landscape) and (min-aspect-ratio: 3/2){
+ .touch.play #touch{bottom:max(3.2dvh,env(safe-area-inset-bottom));padding:0 max(1vw,env(safe-area-inset-left))}
+ .touch.play #screen{width:min(calc(100vw - min(61dvh,340px)),177.777778dvh)}
+}
+@media(max-aspect-ratio: 3/2){
+.touch.play #screen{width:min(100vw,114dvh)}
+.touch.play #touch{position:relative;opacity:1;bottom:auto;margin-top:5vh;height:min(42vw,225px,29dvh)}
+}
+</style>
+</head>
+<body>
+<main id="screen"><canvas width="384" height="216" id="game" tabindex="0" role="application" aria-label="Kung Fu II, Shadow of the Tiger. Enter to start. Arrows to move, jump and duck. Z to punch and X to kick. P to pause. M toggles audio."></canvas></main>
+<div id="touch"><div class="keys"><button data-key="up" aria-label="Jump">▲</button><button data-key="left" aria-label="Left">◀</button><button data-key="right" aria-label="Right">▶</button><button data-key="down" aria-label="Duck">▼</button></div><div class="actions"><button data-key="punch">FIST</button><button data-key="kick">KICK</button></div></div>
+<audio id="song" preload="auto" loop src="THEME_URI"></audio>
+<script>
+'use strict';
+(()=>{
+/*SCRIPT*/
+})();
+</script></body></html>
